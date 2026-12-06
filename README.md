@@ -1,6 +1,6 @@
 # Hi there 👋
 
-- 🔭 Building backend applications with Java / Spring Boot
+- 🔭 Building backend applications with Java / Spring Boot and Go
 - 🤖 Building AI agents with Spring AI and MCP
 - 🌱 Using technology for social progress and community empowerment
 - 📫 How to reach me: [isharamudahama7@gmail.com](mailto:isharamudahama7@gmail.com)
@@ -16,6 +16,7 @@
 ![Spring Boot](https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring AI](https://img.shields.io/badge/SPRING%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Go](https://img.shields.io/badge/GO-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
