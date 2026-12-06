@@ -1,16 +1,16 @@
-# Hi there 👋
+## Hi there 👋
 
 - 🔭 Building backend applications with Java / Spring Boot and Go
 - 🤖 Building AI agents with Spring AI and MCP
 - 🌱 Using technology for social progress and community empowerment
 - 📫 How to reach me: [isharamudahama7@gmail.com](mailto:isharamudahama7@gmail.com)
 
-## 🌐 Socials:
+### 🌐 Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishara-mudahama)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:isharamudahama7@gmail.com)
 
-## 💻 Tech Stack:
+### 💻 Tech Stack:
 
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
