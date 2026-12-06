@@ -1,26 +1,26 @@
-# Hi, I'm Ishara Mudahama 👋
+# Hi there 👋
 
-I am a **Software Developer** from Goma, DR Congo. 
-I love building applications that help people and my community.
+- 🔭 Building backend applications with Java / Spring Boot
+- 🤖 Building AI agents with Spring AI and MCP
+- 🌱 Using technology for social progress and community empowerment
+- 📫 How to reach me: [isharamudahama7@gmail.com](mailto:isharamudahama7@gmail.com)
 
-### 🚀 What I do
-- **Backend**: I use **Java** and **Spring Boot** to build strong systems.
-- **AI**: I build **AI Agents** with **Spring AI** to analyze data.
-- **Frontend**: I use **Next.js** and **Vue.js** for clean interfaces.
+## 🌐 Socials:
 
-### 🛠️ Technologies I use
-- **Languages**: Java, JavaScript.
-- **Frameworks**: Spring Boot, Next.js, Vue.js.
-- **Tools**: Docker, Git, MySQL, PostgreSQL.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishara-mudahama)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:isharamudahama7@gmail.com)
 
-### 📁 Top Projects
-- **Unibank**: A payment system for university fees.
-- **Mdh-Agent**: An AI Agent to help businesses understand their data.
-- **SGEDJ**: A system to manage legal documents for the court.
+## 💻 Tech Stack:
 
-### 📫 How to reach me
-- **Email**: isharamudahama7@gmail.com
-- **LinkedIn**: [www.linkedin.com/in/ishara-mudahama]
-
----
-*“Technology is a lever for progress.”*
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring AI](https://img.shields.io/badge/SPRING%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Go](https://img.shields.io/badge/GO-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Kafka](https://img.shields.io/badge/KAFKA-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
