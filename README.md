@@ -1,9 +1,13 @@
 ## Hi there 👋
 
-- 🔭 Building backend applications with Java / Spring Boot and Go
-- 🤖 Building AI agents with Spring AI and MCP
-- 🌱 Using technology for social progress and community empowerment
-- 📫 How to reach me: [isharamudahama7@gmail.com](mailto:isharamudahama7@gmail.com)
+Computer Engineer passionate about designing digital solutions that drive sustainable development. With a strong focus on backend engineering, I build reliable, scalable systems and aim to specialize in FinTech and Data Science applied to financial technologies.
+
+Currently, I focus on:
+- Building robust backend services and APIs with Java / Spring Boot and Go
+- Designing clean, maintainable architectures for real-world and sustainable impact
+- Exploring FinTech systems and data-driven financial modeling
+- How to reach me: [isharamudahama7@gmail.com](mailto:isharamudahama7@gmail.com)
+
 
 ### 🌐 Socials:
 
