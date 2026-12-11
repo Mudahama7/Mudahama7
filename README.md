@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Computer Engineer passionate about designing digital solutions that drive sustainable development. With a strong focus on backend engineering, I build reliable, scalable systems and aim to specialize in FinTech and Data Science applied to financial technologies.
+I'm a Software Engineer passionate about designing digital solutions that drive sustainable development. With a strong focus on backend engineering, I build reliable, scalable systems and aim to specialize in FinTech and Data Science applied to financial technologies.
 
 Currently, I focus on:
 - Building robust backend services and APIs with Java / Spring Boot and Go
